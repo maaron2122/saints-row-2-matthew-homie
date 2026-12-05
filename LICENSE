@@ -1,0 +1,23 @@
+MIT License
+
+Copyright (c) 2026 [your name here]
+
+This license applies to the original work in this repository: the installer scripts
+(matthew_installer.ps1, matthew_installer.py and the .bat/.sh launchers), tools/sr2vehicle.py,
+and Matthew's voice recordings, pictures and truck design. It does NOT apply to Saints Row 2's
+own game data, which belongs to its respective owners; edited game files in
+Matthew_Homie_Mod/data are provided for modding use only.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of the software
+covered by this license, to deal in it without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of it,
+and to permit persons to whom it is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
