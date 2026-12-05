@@ -1829,7 +1829,7 @@
 				<category_equip_chance>100</category_equip_chance>
 				<weapon_equip_chances>
 					<weapon_chance_element>
-						<weapon>pump_action_shotgun</weapon>
+						<weapon>SKR-9</weapon>
 						<chance>100</chance>
 						</weapon_chance_element>
 					</weapon_equip_chances>

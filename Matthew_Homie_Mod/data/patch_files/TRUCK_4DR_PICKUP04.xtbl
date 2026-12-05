@@ -6466,7 +6466,7 @@
                       <Component>Paint</Component>
                       <Color_Slot>Paint</Color_Slot>
                       <Color>
-                        <Color_Pool>Metal Black Titanium</Color_Pool>
+                        <Color_Pool>Gang Royal Purple</Color_Pool>
                       </Color>
                     </Color_Choice>
                     <Color_Choice>
@@ -6474,7 +6474,7 @@
                       <Component>Paint</Component>
                       <Color_Slot>Paint</Color_Slot>
                       <Color>
-                        <Color_Pool>Metal Stainless Steel</Color_Pool>
+                        <Color_Pool>Metal Chrome</Color_Pool>
                       </Color>
                     </Color_Choice>
                     <Color_Choice>
@@ -6482,7 +6482,7 @@
                       <Component>Paint</Component>
                       <Color_Slot>Paint</Color_Slot>
                       <Color>
-                        <Color_Pool>Metal Stainless Steel</Color_Pool>
+                        <Color_Pool>Metal Gold</Color_Pool>
                       </Color>
                     </Color_Choice>
                     <Color_Choice>

@@ -5,7 +5,7 @@ Adds Matthew, a brand-new homie with his own recorded voice (89 lines), his own
 look, contact photo and HUD picture. He doesn't replace anyone - every other
 homie stays exactly as it is.
 
-Matthew drives his own custom ride: a low, gunmetal "fighter-truck" with a long
+Matthew drives his own custom ride: a low, Saints-purple "fighter-truck" with a long
 pointed nose, a swept-back cockpit, twin tail fins, flared arches and big wheels.
 
   * Unlocks together with Troy (finish Troy's Fight Club activity).
@@ -63,7 +63,7 @@ The installer checks your files first and changes nothing if they aren't the ori
 GOOD TO KNOW
 ------------
   * The truck shape, ride height and wheel spacing apply to EVERY Compensator in the
-    game. Matthew's own truck also gets the gunmetal paint, light bar and big wheels.
+    game. Matthew's own truck also gets the purple paint, gold rims, light bar and big wheels.
   * The truck still uses the stock Compensator's collision, so its long nose can poke
     slightly into walls before it touches them.
   * Don't use Steam's "Verify integrity of game files" while the mod is installed -

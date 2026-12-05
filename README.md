@@ -13,7 +13,7 @@ Works with the **Steam version** of Saints Row 2 on **Windows**, **Steam Deck** 
 - **New homie, not a replacement.** Matthew gets his own slot in the homie list and the phone.
 - **His own voice.** 89 recorded lines for combat, phone calls, cheering, pain and more, added to
   the game's voice bank without touching anyone else's lines.
-- **His own ride.** A low, gunmetal "fighter-truck" built on the Compensator: long pointed nose,
+- **His own ride.** A low, Saints-purple "fighter-truck" built on the Compensator: long pointed nose,
   swept-back cockpit, twin tail fins, flared arches, big wheels and a roof light bar.
 - **Safe install.** The installer checks your files first, keeps a backup of everything it changes,
   and the uninstaller puts the game back exactly as it was.
@@ -69,12 +69,17 @@ Each original is saved as `<file>.before-matthew-mod`.
 ## Good to know
 
 - The truck's shape, ride height and wheel spacing apply to **every Compensator** in the game.
-  Matthew's own truck also gets the gunmetal paint, light bar and big wheels.
+  Matthew's own truck also gets the Saints purple paint, gold rims, light bar and big wheels.
 - The truck still uses the stock Compensator's collision, so its long nose can poke slightly
   into walls.
 - Don't run Steam's **Verify integrity of game files** while the mod is installed: it overwrites the
   modded files. If you did, run Uninstall, then Install again.
 - Other mods that change `patch.vpp_pc`, the story voice bank or the Compensator may conflict.
+
+## Changelog
+
+- **1.1** - Fixed Matthew's left arm disappearing (he now carries an SKR-9 SMG instead of a shotgun). Truck repainted Saints purple with chrome trim and gold rims.
+- **1.0** - First release.
 
 ## Repository layout
 
