@@ -90,7 +90,7 @@ docs/images/            screenshots and renders
 
 ## Credits
 
-- Mod and Matthew's voice: **[your name here]**
+- Mod and Matthew's voice: **maaron2122**
 - Thanks to the Saints Row 2 modding community, including the
   [Juiced Patch](https://github.com/kobraworksmodding/saints-row-2-juiced-patch) project, whose open
   source code documents the game's audio name map.
