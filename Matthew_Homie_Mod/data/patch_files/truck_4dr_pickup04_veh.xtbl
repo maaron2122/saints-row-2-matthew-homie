@@ -32,8 +32,8 @@
 				<Name>Front</Name>
 				<Wheel_Does_Handbrake>true</Wheel_Does_Handbrake>
 				<Wheel_Friction>.3</Wheel_Friction>
-				<Wheel_Spring_Length>.22</Wheel_Spring_Length>
-				<Wheel_Spring_Strength>60</Wheel_Spring_Strength>
+				<Wheel_Spring_Length>.37</Wheel_Spring_Length>
+				<Wheel_Spring_Strength>40</Wheel_Spring_Strength>
 				<Wheel_Damp_Comp>1.5</Wheel_Damp_Comp>
 				<Wheel_Damp_Exp>1.5</Wheel_Damp_Exp>
 				<Wheel_Does_Steer>true</Wheel_Does_Steer>
@@ -46,8 +46,8 @@
 				<Name>Rear</Name>
 				<Wheel_Does_Handbrake>true</Wheel_Does_Handbrake>
 				<Wheel_Friction>.4</Wheel_Friction>
-				<Wheel_Spring_Length>.25</Wheel_Spring_Length>
-				<Wheel_Spring_Strength>50</Wheel_Spring_Strength>
+				<Wheel_Spring_Length>.40</Wheel_Spring_Length>
+				<Wheel_Spring_Strength>30</Wheel_Spring_Strength>
 				<Wheel_Damp_Comp>.5</Wheel_Damp_Comp>
 				<Wheel_Damp_Exp>.5</Wheel_Damp_Exp>
 				<Wheel_Engine_Torque>1</Wheel_Engine_Torque>

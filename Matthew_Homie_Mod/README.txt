@@ -5,8 +5,8 @@ Adds Matthew, a brand-new homie with his own recorded voice (89 lines), his own
 look, contact photo and HUD picture. He doesn't replace anyone - every other
 homie stays exactly as it is.
 
-Matthew drives his own custom ride: a low, Saints-purple "fighter-truck" with a long
-pointed nose, a swept-back cockpit, twin tail fins, flared arches and big wheels.
+Matthew drives his own ride, the Saints Volt: a new purple pickup with a wedge cab,
+a closed bed cover and black titanium rims. You can buy one too at Foreign Power ($12,000).
 
   * Unlocks together with Troy (finish Troy's Fight Club activity).
   * Call him from your phone like any other homie.
@@ -52,7 +52,7 @@ Your original files come back exactly as they were.
 
 WHAT IT CHANGES
 ---------------
-  patch.vpp_pc   Matthew's character, homie entry, pictures and truck (added; the rest kept)
+  patch.vpp_pc   Matthew's character, homie entry, pictures and the Saints Volt (added; the rest kept)
   audio.vpp_pc   89 new voice cues appended to the story voice list
   music4.vpp_pc  89 recorded voice clips appended to the story voice bank
   voice_pc       Matthew's voice persona
@@ -62,14 +62,13 @@ The installer checks your files first and changes nothing if they aren't the ori
 
 GOOD TO KNOW
 ------------
-  * The truck shape, ride height and wheel spacing apply to EVERY Compensator in the
-    game. Matthew's own truck also gets the purple paint, gold rims, light bar and big wheels.
-  * The truck still uses the stock Compensator's collision, so its long nose can poke
-    slightly into walls before it touches them.
+  * The Saints Volt is its own vehicle, so the stock Compensator is left as it was.
+  * The Volt uses the Compensator's collision, so its body can poke slightly into
+    walls before it touches them.
   * Don't use Steam's "Verify integrity of game files" while the mod is installed -
     it will overwrite the modded files. (If you did, run Uninstall, then Install again.)
-  * Other mods that also change patch.vpp_pc, the voice bank or the Compensator may
-    conflict. Install Matthew on a clean game for best results.
+  * Other mods that also change patch.vpp_pc, the voice bank, the vehicle list or the
+    dealerships may conflict. Install Matthew on a clean game for best results.
 
 
 CREDITS

@@ -39,7 +39,7 @@
           <Character>npc_homie_JaneV</Character>
         </Human>
       </Humans>
-      <Flags></Flags>
+      <Flags />
       <Image_name>ui_menu_cell_hom_jane</Image_name>
       <Persona>SP_JANE</Persona>
     </Homie>
@@ -62,7 +62,7 @@
           <Character>npc_homie_Gat</Character>
         </Human>
       </Humans>
-      <Flags></Flags>
+      <Flags />
       <Image_name>ui_menu_cell_hom_gat</Image_name>
       <Persona>SP_GAT</Persona>
     </Homie>
@@ -85,7 +85,7 @@
           <Character>npc_homie_Lee</Character>
         </Human>
       </Humans>
-      <Flags></Flags>
+      <Flags />
       <Image_name>ui_menu_cell_hom_lee</Image_name>
       <Persona>SP_LEE</Persona>
     </Homie>
@@ -108,7 +108,7 @@
           <Character>npc_homie_Pierce</Character>
         </Human>
       </Humans>
-      <Flags></Flags>
+      <Flags />
       <Image_name>ui_menu_cell_hom_pierce</Image_name>
       <Persona>SP_PIERCE</Persona>
     </Homie>
@@ -131,7 +131,7 @@
           <Character>npc_homie_Shaundi</Character>
         </Human>
       </Humans>
-      <Flags></Flags>
+      <Flags />
       <Image_name>ui_menu_cell_hom_shaundi</Image_name>
       <Persona>SP_SHAUNDI</Persona>
     </Homie>
@@ -154,7 +154,7 @@
           <Character>npc_homie_Troy</Character>
         </Human>
       </Humans>
-      <Flags></Flags>
+      <Flags />
       <Image_name>ui_menu_cell_hom_troy</Image_name>
       <Persona>SP_TROY</Persona>
     </Homie>
@@ -166,9 +166,9 @@
       </_Editor>
       <Vehicles>
         <Vehicle_Entry>
-          <Vehicle>truck_4dr_pickup04</Vehicle>
+          <Vehicle>sc_volt</Vehicle>
           <Weight>100</Weight>
-          <Vehicle_Variant>Matthew</Vehicle_Variant>
+          <Vehicle_Variant>Standard</Vehicle_Variant>
         </Vehicle_Entry>
       </Vehicles>
       <Available_Foley>cell phone</Available_Foley>
@@ -178,7 +178,7 @@
           <Character>npc_homie_Matthew</Character>
         </Human>
       </Humans>
-      <Flags></Flags>
+      <Flags />
       <Image_name>ui_menu_cell_hom_matthew</Image_name>
       <Persona>SP_MATT</Persona>
     </Homie>
@@ -201,7 +201,7 @@
           <Character>npc_homie_Tobias</Character>
         </Human>
       </Humans>
-      <Flags></Flags>
+      <Flags />
       <Image_name>ui_menu_cell_hom_tobias</Image_name>
       <Persona>SP_TOBIAS</Persona>
     </Homie>
@@ -224,7 +224,7 @@
           <Character>npc_homie_ZombieCarlos</Character>
         </Human>
       </Humans>
-      <Flags></Flags>
+      <Flags />
       <Image_name>ui_menu_cell_hom_zombie</Image_name>
       <Persona>SP_M_ZOMBIE1</Persona>
     </Homie>
@@ -254,7 +254,7 @@
         <Flag>is wheelman</Flag>
       </Flags>
       <Image_name>ui_menu_cell_hom_dex</Image_name>
-      <Persona></Persona>
+      <Persona />
     </Homie>
     <Homie>
       <Name>assassin_squad</Name>
@@ -279,9 +279,9 @@
       <_Editor>
         <Category>Entries</Category>
       </_Editor>
-      <Flags></Flags>
+      <Flags />
       <Image_name>ui_menu_cell_hom_dex</Image_name>
-      <Persona></Persona>
+      <Persona />
     </Homie>
   </TableTemplates>
   <TableDescription>

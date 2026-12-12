@@ -1,0 +1,3099 @@
+<root>
+  <Table>
+    <Custom_vehicle_properties>
+      <Name>sc_volt</Name>
+      <Clean_Components />
+      <Component_Slots>
+        <Slot>
+          <Name>Chassis</Name>
+          <Camera_Info>(none selected)</Camera_Info>
+          <Components>
+            <Component>
+              <Name>standard</Name>
+              <DisplayName>COMPONENT_CHASSIS</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list />
+                  <Material_list>Body_CarpaintA1, Trim_A, Trim_B, Trim_C, Glass_Windows, Interior_A, Mechanical_Floor, Tire_Rubber, Rim_Metal, Rim_Black, Light_Headlight, Body_CarpaintB, Body_CarpaintC, Body_CarpaintD, Grill_Tile, Light_HeadlightL, Light_HeadlightR, Light_Turn_FL, Light_Turn_FR, Light_Turn_BL, Light_Turn_BR, Light_ReverseL, Light_ReverseR, Light_BrakeL, Light_BrakeR, Light_RallyL1, Light_RallyL2, Light_RallyR1, Light_RallyR2, Body_CarpaintA2, Mechanical_1</Material_list>
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Hood</Name>
+          <Camera_Info>NRG_Hood</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>1</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 2</Name>
+              <DisplayName>COMPONENT_OPTION_2</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>2</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 3</Name>
+              <DisplayName>COMPONENT_OPTION_3</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>3</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Exhaust Tips</Name>
+          <Camera_Info>SUV_Bed</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>40</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 2</Name>
+              <DisplayName>COMPONENT_OPTION_2</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>41</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 3</Name>
+              <DisplayName>COMPONENT_OPTION_3</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>40, 41</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 4</Name>
+              <DisplayName>COMPONENT_OPTION_4</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>42</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 5</Name>
+              <DisplayName>COMPONENT_OPTION_5</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>43</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 6</Name>
+              <DisplayName>COMPONENT_OPTION_6</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>42, 43</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 7</Name>
+              <DisplayName>COMPONENT_OPTION_7</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>40, 41, 42, 43</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Grill</Name>
+          <Camera_Info>NRG_Grill</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>51</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 2</Name>
+              <DisplayName>COMPONENT_OPTION_2</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>52</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 3</Name>
+              <DisplayName>COMPONENT_OPTION_3</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>53</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 4</Name>
+              <DisplayName>COMPONENT_OPTION_4</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>54</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list />
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Rear Mods</Name>
+          <Camera_Info>Compact_Window</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>70</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 2</Name>
+              <DisplayName>COMPONENT_OPTION_2</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>71</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 3</Name>
+              <DisplayName>COMPONENT_OPTION_3</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>73</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 4</Name>
+              <DisplayName>COMPONENT_OPTION_4</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>73, 74</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 5</Name>
+              <DisplayName>COMPONENT_OPTION_5</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>72</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 6</Name>
+              <DisplayName>COMPONENT_OPTION_6</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>75</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list />
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Roof</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>80</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list />
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Antenna</Name>
+          <Camera_Info>NRG_Hood</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>90</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 2</Name>
+              <DisplayName>COMPONENT_OPTION_2</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>91</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 3</Name>
+              <DisplayName>COMPONENT_OPTION_3</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>90, 91</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list />
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Miscellaneous</Name>
+          <Camera_Info>SUV_GasCap</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>110</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list />
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Nitrous</Name>
+          <Camera_Info>NRG_Hood</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Add Nitrous</Name>
+              <DisplayName>COMPONENT_ADD_NITROUS</DisplayName>
+              <Price>150</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags>
+                    <Flag>Gives NOS</Flag>
+                  </Performance_flags>
+                </Performance_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags />
+                </Performance_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Kneecappers</Name>
+          <Camera_Info>SUV_RB_Rim</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>150</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags>
+                    <Flag>Kneecappers</Flag>
+                  </Performance_flags>
+                </Performance_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags />
+                </Performance_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Torque</Name>
+          <Camera_Info>NRG_Hood</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>150</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags>
+                    <Flag>Torque</Flag>
+                  </Performance_flags>
+                </Performance_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags />
+                </Performance_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Tire Durability</Name>
+          <Camera_Info>SUV_RB_Rim</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>150</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags>
+                    <Flag>Tire Durability</Flag>
+                  </Performance_flags>
+                </Performance_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags />
+                </Performance_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Reinforced Frame</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>150</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags>
+                    <Flag>Reinforced Frame</Flag>
+                  </Performance_flags>
+                </Performance_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags />
+                </Performance_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Reinforced Bumper</Name>
+          <Camera_Info>SUV_Bumper</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>150</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags>
+                    <Flag>Reinforced Bumper</Flag>
+                  </Performance_flags>
+                </Performance_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Performance_component>
+                  <Performance_flags />
+                </Performance_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Front Bumper</Name>
+          <Camera_Info>SUV_Bumper</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>10</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 2</Name>
+              <DisplayName>COMPONENT_OPTION_2</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>11</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 3</Name>
+              <DisplayName>COMPONENT_OPTION_3</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>12</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Rear Bumper</Name>
+          <Camera_Info>SUV_Rear_Bumper</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>13</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 2</Name>
+              <DisplayName>COMPONENT_OPTION_2</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>14</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 3</Name>
+              <DisplayName>COMPONENT_OPTION_3</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>15</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>BH04</Name>
+              <DisplayName>COMPONENT_OPTION_4</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>13, 21</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Side Skirt</Name>
+          <Camera_Info>SUV_GasCap</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>20</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 2</Name>
+              <DisplayName>COMPONENT_OPTION_2</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>16</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Option 3</Name>
+              <DisplayName>COMPONENT_OPTION_3</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>16, 17</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list />
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Front Mods</Name>
+          <Camera_Info>SUV_Bumper</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Option 1</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list>50</VID_list>
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>COMPONENT_NONE</DisplayName>
+              <Price>0</Price>
+              <Buyable>yes</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Variant_component>
+                  <VID_list />
+                  <Material_list />
+                </Variant_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Dirt 1</Name>
+          <Camera_Info>(none selected)</Camera_Info>
+          <Components>
+            <Component>
+              <Name>dirt 0</Name>
+              <DisplayName>dirt 0</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Dirt_component>
+                  <Dirt_Map>shd_dirt03.tga</Dirt_Map>
+                  <Reveal_Map>sc_volt_G.tga</Reveal_Map>
+                  <Externalized_Dirt_Component>D1 0</Externalized_Dirt_Component>
+                  <Material_list>Body_CarpaintB, Body_CarpaintC, Body_CarpaintD, Trim_A, Trim_B, Trim_C, Glass_Windows, Body_CarpaintA1, Body_CarpaintA2</Material_list>
+                </Dirt_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>dirt 25</Name>
+              <DisplayName>dirt 25</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Dirt_component>
+                  <Dirt_Map>shd_dirt03.tga</Dirt_Map>
+                  <Reveal_Map>sc_volt_G.tga</Reveal_Map>
+                  <Externalized_Dirt_Component>D1 25</Externalized_Dirt_Component>
+                  <Material_list>Body_CarpaintB, Body_CarpaintC, Body_CarpaintD, Trim_A, Trim_B, Trim_C, Glass_Windows, Body_CarpaintA1, Body_CarpaintA2</Material_list>
+                </Dirt_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>dirt 50</Name>
+              <DisplayName>dirt 50</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Dirt_component>
+                  <Dirt_Map>shd_dirt03.tga</Dirt_Map>
+                  <Reveal_Map>sc_volt_G.tga</Reveal_Map>
+                  <Externalized_Dirt_Component>D1 50</Externalized_Dirt_Component>
+                  <Material_list>Body_CarpaintB, Body_CarpaintC, Body_CarpaintD, Trim_A, Trim_B, Trim_C, Glass_Windows, Body_CarpaintA1, Body_CarpaintA2</Material_list>
+                </Dirt_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>dirt 75</Name>
+              <DisplayName>dirt 75</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Dirt_component>
+                  <Dirt_Map>shd_dirt03.tga</Dirt_Map>
+                  <Reveal_Map>sc_volt_G.tga</Reveal_Map>
+                  <Externalized_Dirt_Component>D1 75</Externalized_Dirt_Component>
+                  <Material_list>Body_CarpaintB, Body_CarpaintC, Body_CarpaintD, Trim_A, Trim_B, Trim_C, Glass_Windows, Body_CarpaintA1, Body_CarpaintA2</Material_list>
+                </Dirt_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>dirt 100</Name>
+              <DisplayName>dirt 100</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Dirt_component>
+                  <Dirt_Map>shd_dirt03.tga</Dirt_Map>
+                  <Reveal_Map>sc_volt_G.tga</Reveal_Map>
+                  <Externalized_Dirt_Component>D1 100</Externalized_Dirt_Component>
+                  <Material_list>Body_CarpaintB, Body_CarpaintC, Body_CarpaintD, Trim_A, Trim_B, Trim_C, Glass_Windows, Body_CarpaintA1, Body_CarpaintA2</Material_list>
+                </Dirt_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Dirt 2</Name>
+          <Camera_Info>(none selected)</Camera_Info>
+          <Components>
+            <Component>
+              <Name>dirt 0</Name>
+              <DisplayName>dirt 0</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Dirt_component>
+                  <Dirt_Map>shd_dirt03.tga</Dirt_Map>
+                  <Reveal_Map>Veh_RimDirt01_G.tga</Reveal_Map>
+                  <Externalized_Dirt_Component>D1 0</Externalized_Dirt_Component>
+                  <Material_list>externalized_rim, externalized_rimb</Material_list>
+                </Dirt_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>dirt 25</Name>
+              <DisplayName>dirt 25</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Dirt_component>
+                  <Dirt_Map>shd_dirt03.tga</Dirt_Map>
+                  <Reveal_Map>Veh_RimDirt01_G.tga</Reveal_Map>
+                  <Externalized_Dirt_Component>D1 25</Externalized_Dirt_Component>
+                  <Material_list>externalized_rim, externalized_rimb</Material_list>
+                </Dirt_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>dirt 50</Name>
+              <DisplayName>dirt 50</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Dirt_component>
+                  <Dirt_Map>shd_dirt03.tga</Dirt_Map>
+                  <Reveal_Map>Veh_RimDirt01_G.tga</Reveal_Map>
+                  <Externalized_Dirt_Component>D1 50</Externalized_Dirt_Component>
+                  <Material_list>externalized_rim, externalized_rimb</Material_list>
+                </Dirt_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>dirt 75</Name>
+              <DisplayName>dirt 75</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Dirt_component>
+                  <Dirt_Map>shd_dirt03.tga</Dirt_Map>
+                  <Reveal_Map>Veh_RimDirt01_G.tga</Reveal_Map>
+                  <Externalized_Dirt_Component>D1 75</Externalized_Dirt_Component>
+                  <Material_list>externalized_rim, externalized_rimb</Material_list>
+                </Dirt_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>dirt 100</Name>
+              <DisplayName>dirt 100</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Dirt_component>
+                  <Dirt_Map>shd_dirt03.tga</Dirt_Map>
+                  <Reveal_Map>Veh_RimDirt01_G.tga</Reveal_Map>
+                  <Externalized_Dirt_Component>D1 100</Externalized_Dirt_Component>
+                  <Material_list>externalized_rim, externalized_rimb</Material_list>
+                </Dirt_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Decal 1</Name>
+          <Camera_Info>(none selected)</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Tribal</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Texture_component>
+                  <Material_list>Body_CarpaintA1, Body_CarpaintD</Material_list>
+                  <Texture_var_name>Decal_Map_1</Texture_var_name>
+                  <Texture_bmp_name>Dcl_BLANK.tga</Texture_bmp_name>
+                  <Null_Component>yes</Null_Component>
+                </Texture_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>None</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Texture_component>
+                  <Material_list>Body_CarpaintA1, Body_CarpaintD</Material_list>
+                  <Texture_var_name>Decal_Map_1</Texture_var_name>
+                  <Texture_bmp_name>Dcl_BLANK.tga</Texture_bmp_name>
+                  <Null_Component>yes</Null_Component>
+                </Texture_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Decal 2</Name>
+          <Camera_Info>(none selected)</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Top Stripes</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Texture_component>
+                  <Material_list>Body_CarpaintA1, Body_CarpaintD</Material_list>
+                  <Texture_var_name>Decal_Map_2</Texture_var_name>
+                  <Texture_bmp_name>Dcl_BLANK.tga</Texture_bmp_name>
+                  <Null_Component>yes</Null_Component>
+                </Texture_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>None</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Texture_component>
+                  <Material_list>Body_CarpaintA1, Body_CarpaintD</Material_list>
+                  <Texture_var_name>Decal_Map_2</Texture_var_name>
+                  <Texture_bmp_name>Dcl_BLANK.tga</Texture_bmp_name>
+                  <Null_Component>yes</Null_Component>
+                </Texture_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Decal 3</Name>
+          <Camera_Info>(none selected)</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Side Stripes</Name>
+              <DisplayName>COMPONENT_OPTION_1</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Texture_component>
+                  <Material_list>Body_CarpaintB, Body_CarpaintC</Material_list>
+                  <Texture_var_name>Decal_Map_1</Texture_var_name>
+                  <Texture_bmp_name>Dcl_BLANK.tga</Texture_bmp_name>
+                  <Null_Component>yes</Null_Component>
+                </Texture_component>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>None</Name>
+              <DisplayName>None</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <Texture_component>
+                  <Material_list>Body_CarpaintB, Body_CarpaintC</Material_list>
+                  <Texture_var_name>Decal_Map_1</Texture_var_name>
+                  <Texture_bmp_name>Dcl_BLANK.tga</Texture_bmp_name>
+                  <Null_Component>yes</Null_Component>
+                </Texture_component>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>License Plate</Name>
+          <Camera_Info>(none selected)</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Random 13</Name>
+              <DisplayName>Random</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <License_plate>
+                  <Font_Scale>1</Font_Scale>
+                  <Font_Red>53</Font_Red>
+                  <Font_Green>48</Font_Green>
+                  <Font_Blue>255</Font_Blue>
+                  <Background_Image>ZLPM_1.tga</Background_Image>
+                  <VID_list>13</VID_list>
+                </License_plate>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Random 14</Name>
+              <DisplayName>Random</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <License_plate>
+                  <Font_Scale>1</Font_Scale>
+                  <Font_Red>53</Font_Red>
+                  <Font_Green>48</Font_Green>
+                  <Font_Blue>255</Font_Blue>
+                  <Background_Image>ZLPM_1.tga</Background_Image>
+                  <VID_list>14</VID_list>
+                </License_plate>
+              </Properties>
+            </Component>
+            <Component>
+              <Name>Random 15</Name>
+              <DisplayName>Random</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <No_Backseat_Passengers>no</No_Backseat_Passengers>
+              <Properties>
+                <License_plate>
+                  <Font_Scale>1</Font_Scale>
+                  <Font_Red>53</Font_Red>
+                  <Font_Green>48</Font_Green>
+                  <Font_Blue>255</Font_Blue>
+                  <Background_Image>ZLPM_1.tga</Background_Image>
+                  <VID_list>15</VID_list>
+                </License_plate>
+              </Properties>
+            </Component>
+          </Components>
+        </Slot>
+      </Component_Slots>
+      <Color_Slots>
+        <Slot>
+          <Name>Body Color1</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint 1</Name>
+                  <DisplayName>PAINT_1</DisplayName>
+                  <Material_list>Body_CarpaintA1, Body_CarpaintA2</Material_list>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Body Color2</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint 2</Name>
+                  <DisplayName>PAINT_2</DisplayName>
+                  <Material_list>Body_CarpaintB</Material_list>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Body Color3</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint 3</Name>
+                  <DisplayName>PAINT_3</DisplayName>
+                  <Material_list>Body_CarpaintC</Material_list>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Body Color4</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint 4</Name>
+                  <DisplayName>PAINT_4</DisplayName>
+                  <Material_list>Body_CarpaintD</Material_list>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Body Color</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint</Name>
+                  <DisplayName>COLOR_SLOT_PAINT</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>basic</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Body Color1</Slot>
+                      <Component>Paint 1</Component>
+                    </Component_Element>
+                    <Component_Element>
+                      <Slot>Body Color2</Slot>
+                      <Component>Paint 2</Component>
+                    </Component_Element>
+                    <Component_Element>
+                      <Slot>Body Color3</Slot>
+                      <Component>Paint 3</Component>
+                    </Component_Element>
+                    <Component_Element>
+                      <Slot>Body Color4</Slot>
+                      <Component>Paint 4</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+                <Color_slot>
+                  <Name>Paint 1</Name>
+                  <DisplayName>COLOR_SLOT_PAINT_1</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Body Color1</Slot>
+                      <Component>Paint 1</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+                <Color_slot>
+                  <Name>Paint 2</Name>
+                  <DisplayName>COLOR_SLOT_PAINT_2</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Body Color2</Slot>
+                      <Component>Paint 2</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+                <Color_slot>
+                  <Name>Paint 3</Name>
+                  <DisplayName>COLOR_SLOT_PAINT_3</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Body Color3</Slot>
+                      <Component>Paint 3</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+                <Color_slot>
+                  <Name>Paint 4</Name>
+                  <DisplayName>COLOR_SLOT_PAINT_4</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Body Color4</Slot>
+                      <Component>Paint 4</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Trim Color1</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint</Name>
+                  <DisplayName>COLOR_SLOT_PAINT</DisplayName>
+                  <Material_list>Trim_A</Material_list>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Plastic</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Trim Color2</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint</Name>
+                  <DisplayName>COLOR_SLOT_PAINT</DisplayName>
+                  <Material_list>Trim_B</Material_list>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Plastic</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Trim Color3</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint</Name>
+                  <DisplayName>COLOR_SLOT_PAINT</DisplayName>
+                  <Material_list>Trim_C</Material_list>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Plastic</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Trim Color</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint</Name>
+                  <DisplayName>COLOR_SLOT_PAINT</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>basic</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Plastic</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Trim Color1</Slot>
+                      <Component>Paint</Component>
+                    </Component_Element>
+                    <Component_Element>
+                      <Slot>Trim Color2</Slot>
+                      <Component>Paint</Component>
+                    </Component_Element>
+                    <Component_Element>
+                      <Slot>Trim Color3</Slot>
+                      <Component>Paint</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+                <Color_slot>
+                  <Name>Paint 1</Name>
+                  <DisplayName>COLOR_SLOT_PAINT_1</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Plastic</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Trim Color1</Slot>
+                      <Component>Paint</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+                <Color_slot>
+                  <Name>Paint 2</Name>
+                  <DisplayName>COLOR_SLOT_PAINT_2</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Plastic</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Trim Color2</Slot>
+                      <Component>Paint</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+                <Color_slot>
+                  <Name>Paint 3</Name>
+                  <DisplayName>COLOR_SLOT_PAINT_3</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Plastic</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Trim Color3</Slot>
+                      <Component>Paint</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Rim Color1</Name>
+          <Camera_Info>Exotic_Sport_Rim</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint 1</Name>
+                  <DisplayName>PAINT_4</DisplayName>
+                  <Material_list>externalized_rim</Material_list>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Rim Color2</Name>
+          <Camera_Info>Exotic_Sport_Rim</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint 1</Name>
+                  <DisplayName>PAINT_4</DisplayName>
+                  <Material_list>externalized_rimb</Material_list>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Rim Color</Name>
+          <Camera_Info>Exotic_Sport_Rim</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint</Name>
+                  <DisplayName>COLOR_SLOT_PAINT</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>basic</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Rim Color1</Slot>
+                      <Component>Paint 1</Component>
+                    </Component_Element>
+                    <Component_Element>
+                      <Slot>Rim Color2</Slot>
+                      <Component>Paint 1</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+                <Color_slot>
+                  <Name>Paint 1</Name>
+                  <DisplayName>COLOR_SLOT_PAINT_1</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Rim Color1</Slot>
+                      <Component>Paint 1</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+                <Color_slot>
+                  <Name>Paint 2</Name>
+                  <DisplayName>COLOR_SLOT_PAINT_2</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>advanced</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Metal</Name>
+                      <Price>0</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Rim Color2</Slot>
+                      <Component>Paint 1</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Window Tint</Name>
+          <Camera_Info>Compact_Window</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Window Tint</Name>
+              <DisplayName>COMPONENT_WINDOW_TINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Tint</Name>
+                  <DisplayName>COLOR_SLOT_TINT</DisplayName>
+                  <Material_list>Glass_Windows</Material_list>
+                  <Material_type>Glass</Material_type>
+                  <Advanced>basic</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Glass</Name>
+                      <Price>50</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Interior Color</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>yes</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint</Name>
+                  <DisplayName>COLOR_SLOT_PAINT</DisplayName>
+                  <Material_list>Interior_A</Material_list>
+                  <Material_type>Standard</Material_type>
+                  <Advanced>basic</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Interiors</Name>
+                      <Price>50</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Mechanical Color</Name>
+          <Camera_Info>Standard</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint</Name>
+                  <DisplayName>COLOR_SLOT_PAINT</DisplayName>
+                  <Material_list>Mechanical_Floor</Material_list>
+                  <Material_type>Standard</Material_type>
+                  <Advanced>basic</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Interiors</Name>
+                      <Price>50</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid />
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+        <Slot>
+          <Name>Color Schemes</Name>
+          <Camera_Info>Truck_Fire_Lights</Camera_Info>
+          <Components>
+            <Component>
+              <Name>Paint</Name>
+              <DisplayName>COMPONENT_PAINT</DisplayName>
+              <Price>100</Price>
+              <Buyable>no</Buyable>
+              <Color_slots>
+                <Color_slot>
+                  <Name>Paint</Name>
+                  <DisplayName>COLOR_SLOT_PAINT</DisplayName>
+                  <Material_type>Car Paint</Material_type>
+                  <Advanced>basic</Advanced>
+                  <Palettes>
+                    <Palette>
+                      <Name>Opaque Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Matte Paint</Name>
+                      <Price>25</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Gloss Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Candy Paint</Name>
+                      <Price>50</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Pearlescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Iridescent Paint</Name>
+                      <Price>100</Price>
+                    </Palette>
+                    <Palette>
+                      <Name>Tricked Metallic</Name>
+                      <Price>100</Price>
+                    </Palette>
+                  </Palettes>
+                  <All_VID_Required>yes</All_VID_Required>
+                  <Color_Components_Grid>
+                    <Component_Element>
+                      <Slot>Body Color</Slot>
+                      <Component>Paint</Component>
+                    </Component_Element>
+                    <Component_Element>
+                      <Slot>Rim Color</Slot>
+                      <Component>Paint</Component>
+                    </Component_Element>
+                    <Component_Element>
+                      <Slot>Trim Color</Slot>
+                      <Component>Paint</Component>
+                    </Component_Element>
+                  </Color_Components_Grid>
+                </Color_slot>
+              </Color_slots>
+            </Component>
+          </Components>
+        </Slot>
+      </Color_Slots>
+      <Externalized_Components>
+        <Externalized_Element>
+          <Externalized_Component>W_000_F_Extra_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_000_F_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_000_F_Reg_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_000_F_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_000_F_Extra_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_001_F_Extra_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_001_F_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_001_F_Reg_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_001_F_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_001_F_Extra_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_003_F_Extra_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_003_F_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_003_F_Reg_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_003_F_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_003_F_Extra_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_004_F_Extra_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_004_F_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_004_F_Reg_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_004_F_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_004_F_Extra_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_006_F_Extra_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_006_F_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_006_F_Reg_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_006_F_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_006_F_Extra_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_000_R_Extra_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_000_R_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_000_R_Reg_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_000_R_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_000_R_Extra_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_001_R_Extra_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_001_R_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_001_R_Reg_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_001_R_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_001_R_Extra_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_003_R_Extra_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_003_R_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_003_R_Reg_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_003_R_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_003_R_Extra_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_005_R_Extra_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_005_R_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_005_R_Reg_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_005_R_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_005_R_Extra_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_006_R_Extra_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_006_R_High_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_006_R_Reg_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_006_R_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+        <Externalized_Element>
+          <Externalized_Component>W_006_R_Extra_Low_Profile</Externalized_Component>
+        </Externalized_Element>
+      </Externalized_Components>
+      <Externalized_Wheel_Groups>
+        <Wheel_Group_Element>
+          <Group>Family001</Group>
+        </Wheel_Group_Element>
+        <Wheel_Group_Element>
+          <Group>Family002</Group>
+        </Wheel_Group_Element>
+        <Wheel_Group_Element>
+          <Group>Family003</Group>
+        </Wheel_Group_Element>
+        <Wheel_Group_Element>
+          <Group>Family004</Group>
+        </Wheel_Group_Element>
+        <Wheel_Group_Element>
+          <Group>Family005</Group>
+        </Wheel_Group_Element>
+        <Wheel_Group_Element>
+          <Group>Family006</Group>
+        </Wheel_Group_Element>
+        <Wheel_Group_Element>
+          <Group>Family007</Group>
+        </Wheel_Group_Element>
+      </Externalized_Wheel_Groups>
+    </Custom_vehicle_properties>
+  </Table>
+  <TableTemplates>
+  </TableTemplates>
+  <TableDescription>
+    <Name>Custom_vehicle_properties</Name>
+    <Type>TableDescription</Type>
+    <Display_Name>Custom vehicle properties</Display_Name>
+    <Element>
+      <Name>Name</Name>
+      <Type>Reference</Type>
+      <Reference>
+        <File>vehicles.xtbl</File>
+        <Type>Vehicle.Name</Type>
+        <OpenSeparate>False</OpenSeparate>
+      </Reference>
+    </Element>
+    <Element>
+      <Name>Clean_Components</Name>
+      <Type>Grid</Type>
+      <Display_Name>Clean Components</Display_Name>
+      <Element>
+        <Name>Clean_Element</Name>
+        <Type>Element</Type>
+        <Element>
+          <Name>Material_List</Name>
+          <Type>String</Type>
+          <Display_Name>Material List</Display_Name>
+        </Element>
+        <Element>
+          <Name>Texture_Variable_Name</Name>
+          <Type>String</Type>
+          <Display_Name>Texture Variable Name</Display_Name>
+        </Element>
+        <Element>
+          <Name>Texture_Image_Name</Name>
+          <Type>String</Type>
+          <Display_Name>Texture Image Name</Display_Name>
+        </Element>
+      </Element>
+      <Num_Display_Rows>8</Num_Display_Rows>
+    </Element>
+    <Element>
+      <Name>Component_Slots</Name>
+      <Type>Grid</Type>
+      <Default>0</Default>
+      <Element>
+        <Name>Slot</Name>
+        <Type>Element</Type>
+        <Element>
+          <Name>Name</Name>
+          <Type>Reference</Type>
+          <Reference>
+            <File>vehicle_cust_slots.xtbl</File>
+            <Type>Vehicle_slot.Name</Type>
+            <OpenSeparate>False</OpenSeparate>
+          </Reference>
+        </Element>
+        <Element>
+          <Name>Camera_Info</Name>
+          <Type>Reference</Type>
+          <Display_Name>Camera Information</Display_Name>
+          <Description>Camera information for this slot.</Description>
+          <Required>false</Required>
+          <Reference>
+            <File>vehicle_cust_cameras.xtbl</File>
+            <Type>Camera_Info.Name</Type>
+            <OpenSeparate>False</OpenSeparate>
+          </Reference>
+        </Element>
+        <Element>
+          <Name>Components</Name>
+          <Type>Grid</Type>
+          <Element>
+            <Name>Component</Name>
+            <Type>Element</Type>
+            <Element>
+              <Name>Name</Name>
+              <Type>String</Type>
+            </Element>
+            <Element>
+              <Name>DisplayName</Name>
+              <Type>Reference</Type>
+              <Reference>
+                <File>localized_exports\CustVehicleComponents.xtbl</File>
+                <Type>CustVehicleComponents_Identifier.Name</Type>
+                <OpenSeparate>False</OpenSeparate>
+              </Reference>
+            </Element>
+            <Element>
+              <Name>Price</Name>
+              <Type>Int</Type>
+              <Default>0</Default>
+            </Element>
+            <Element>
+              <Name>Buyable</Name>
+              <Type>Selection</Type>
+              <Description>Yes if the player can buy this component.</Description>
+              <Default>yes</Default>
+              <Choice>no</Choice>
+              <Choice>yes</Choice>
+            </Element>
+            <Element>
+              <Name>No_Backseat_Passengers</Name>
+              <Type>Selection</Type>
+              <Display_Name>No Backseat Passengers</Display_Name>
+              <Description>Do not allow this option to be presented to the player if there are passengers in the back seat of the car.</Description>
+              <Default>no</Default>
+              <Choice>no</Choice>
+              <Choice>yes</Choice>
+            </Element>
+            <Element>
+              <Name>Properties</Name>
+              <Type>ComboElement</Type>
+              <Element>
+                <Name>Variant_component</Name>
+                <Type>Element</Type>
+                <Display_Name>Variant Component</Display_Name>
+                <Required>false</Required>
+                <Element>
+                  <Name>VID_list</Name>
+                  <Type>String</Type>
+                  <Display_Name>VID List</Display_Name>
+                  <Required>false</Required>
+                </Element>
+                <Element>
+                  <Name>Material_list</Name>
+                  <Type>String</Type>
+                  <Display_Name>Material List</Display_Name>
+                  <Required>false</Required>
+                </Element>
+                <Element>
+                  <Name>Required_list</Name>
+                  <Type>Grid</Type>
+                  <Required>false</Required>
+                  <Element>
+                    <Name>Required_Element</Name>
+                    <Type>Element</Type>
+                    <Element>
+                      <Name>Slot</Name>
+                      <Type>String</Type>
+                    </Element>
+                    <Element>
+                      <Name>Component</Name>
+                      <Type>String</Type>
+                    </Element>
+                  </Element>
+                  <Num_Display_Rows>8</Num_Display_Rows>
+                </Element>
+              </Element>
+              <Element>
+                <Name>Texture_component</Name>
+                <Type>Element</Type>
+                <Display_Name>Texture Component</Display_Name>
+                <Required>false</Required>
+                <Element>
+                  <Name>Material_list</Name>
+                  <Type>String</Type>
+                  <Display_Name>Material List</Display_Name>
+                </Element>
+                <Element>
+                  <Name>Texture_var_name</Name>
+                  <Type>String</Type>
+                  <Display_Name>Texture Variable Name</Display_Name>
+                </Element>
+                <Element>
+                  <Name>Texture_bmp_name</Name>
+                  <Type>String</Type>
+                  <Display_Name>Texture Image Name</Display_Name>
+                </Element>
+                <Element>
+                  <Name>Null_Component</Name>
+                  <Type>Selection</Type>
+                  <Display_Name>Null Component</Display_Name>
+                  <Description>Help the code figure out when there is no decal on the vehicle.</Description>
+                  <Default>no</Default>
+                  <Choice>no</Choice>
+                  <Choice>yes</Choice>
+                </Element>
+              </Element>
+              <Element>
+                <Name>Performance_component</Name>
+                <Type>Element</Type>
+                <Display_Name>Performance Component</Display_Name>
+                <Required>false</Required>
+                <Element>
+                  <Name>Performance_flags</Name>
+                  <Type>Flags</Type>
+                  <Display_Name>Performance Flags</Display_Name>
+                  <Flag>Gives NOS</Flag>
+                  <Flag>Hydraulics</Flag>
+                  <Flag>Torque</Flag>
+                  <Flag>Reinforced Frame</Flag>
+                  <Flag>Tire Durability</Flag>
+                  <Flag>Reinforced Bumper</Flag>
+                  <Flag>Adjustable Suspension</Flag>
+                  <Flag>Kneecappers</Flag>
+                </Element>
+              </Element>
+              <Element>
+                <Name>Dirt_component</Name>
+                <Type>Element</Type>
+                <Display_Name>Dirt Component</Display_Name>
+                <Required>false</Required>
+                <Element>
+                  <Name>Externalized_Dirt_Component</Name>
+                  <Type>Reference</Type>
+                  <Display_Name>Externalized Dirt Component</Display_Name>
+                  <Reference>
+                    <File>vehicles\externalized_vehicle_components.xtbl</File>
+                    <Type>Custom_vehicle_properties.Component_Slots.Slot.Components.Component.Name</Type>
+                    <OpenSeparate>False</OpenSeparate>
+                  </Reference>
+                </Element>
+                <Element>
+                  <Name>Dirt_Map</Name>
+                  <Type>String</Type>
+                  <Display_Name>Dirt Map</Display_Name>
+                </Element>
+                <Element>
+                  <Name>Reveal_Map</Name>
+                  <Type>String</Type>
+                  <Display_Name>Reveal Map</Display_Name>
+                </Element>
+                <Element>
+                  <Name>Material_List</Name>
+                  <Type>String</Type>
+                  <Display_Name>Material List</Display_Name>
+                </Element>
+              </Element>
+            </Element>
+          </Element>
+          <Num_Display_Rows>8</Num_Display_Rows>
+        </Element>
+      </Element>
+      <Num_Display_Rows>8</Num_Display_Rows>
+    </Element>
+    <Element>
+      <Name>Color_Slots</Name>
+      <Type>Grid</Type>
+      <Default>0</Default>
+      <Element>
+        <Name>Slot</Name>
+        <Type>Element</Type>
+        <Element>
+          <Name>Name</Name>
+          <Type>Reference</Type>
+          <Reference>
+            <File>vehicle_cust_slots.xtbl</File>
+            <Type>Vehicle_slot.Name</Type>
+            <OpenSeparate>False</OpenSeparate>
+          </Reference>
+        </Element>
+        <Element>
+          <Name>Camera_Info</Name>
+          <Type>Reference</Type>
+          <Display_Name>Camera Information</Display_Name>
+          <Description>Camera information for this slot.</Description>
+          <Required>false</Required>
+          <Reference>
+            <File>vehicle_cust_cameras.xtbl</File>
+            <Type>Camera_Info.Name</Type>
+            <OpenSeparate>False</OpenSeparate>
+          </Reference>
+        </Element>
+        <Element>
+          <Name>Components</Name>
+          <Type>Grid</Type>
+          <Element>
+            <Name>Component</Name>
+            <Type>Element</Type>
+            <Element>
+              <Name>Name</Name>
+              <Type>String</Type>
+            </Element>
+            <Element>
+              <Name>DisplayName</Name>
+              <Type>Reference</Type>
+              <Reference>
+                <File>localized_exports\CustVehicleComponents.xtbl</File>
+                <Type>CustVehicleComponents_Identifier.Name</Type>
+                <OpenSeparate>False</OpenSeparate>
+              </Reference>
+            </Element>
+            <Element>
+              <Name>Price</Name>
+              <Type>Int</Type>
+              <Default>0</Default>
+            </Element>
+            <Element>
+              <Name>Buyable</Name>
+              <Type>Selection</Type>
+              <Description>Yes if the player can buy this component.</Description>
+              <Default>yes</Default>
+              <Choice>no</Choice>
+              <Choice>yes</Choice>
+            </Element>
+            <Element>
+              <Name>Color_slots</Name>
+              <Type>Grid</Type>
+              <Display_Name>Color Slots</Display_Name>
+              <Element>
+                <Name>Color_slot</Name>
+                <Type>Element</Type>
+                <Element>
+                  <Name>Name</Name>
+                  <Type>String</Type>
+                </Element>
+                <Element>
+                  <Name>DisplayName</Name>
+                  <Type>Reference</Type>
+                  <Reference>
+                    <File>localized_exports\CustVehicleColorSlots.xtbl</File>
+                    <Type>CustVehicleColorSlots_Identifier.Name</Type>
+                    <OpenSeparate>False</OpenSeparate>
+                  </Reference>
+                </Element>
+                <Element>
+                  <Name>Material_list</Name>
+                  <Type>String</Type>
+                  <Display_Name>Material List</Display_Name>
+                  <Required>false</Required>
+                </Element>
+                <Element>
+                  <Name>Material_type</Name>
+                  <Type>Selection</Type>
+                  <Display_Name>Material Type</Display_Name>
+                  <Default>Car Paint</Default>
+                  <Choice>Car Paint</Choice>
+                  <Choice>Standard</Choice>
+                  <Choice>Chrome</Choice>
+                  <Choice>Glass</Choice>
+                </Element>
+                <Element>
+                  <Name>Advanced</Name>
+                  <Type>Selection</Type>
+                  <Default>basic</Default>
+                  <Choice>basic</Choice>
+                  <Choice>advanced</Choice>
+                </Element>
+                <Element>
+                  <Name>Palettes</Name>
+                  <Type>Grid</Type>
+                  <Element>
+                    <Name>Palette</Name>
+                    <Type>Element</Type>
+                    <Element>
+                      <Name>Name</Name>
+                      <Type>Reference</Type>
+                      <Reference>
+                        <File>vehicle_cust_color_sets.xtbl</File>
+                        <Type>Color_Set.Name</Type>
+                        <OpenSeparate>False</OpenSeparate>
+                      </Reference>
+                    </Element>
+                    <Element>
+                      <Name>Price</Name>
+                      <Type>Int</Type>
+                      <Default>0</Default>
+                    </Element>
+                  </Element>
+                  <Num_Display_Rows>8</Num_Display_Rows>
+                </Element>
+                <Element>
+                  <Name>Required_VIDs</Name>
+                  <Type>String</Type>
+                  <Display_Name>Required VIDs</Display_Name>
+                  <Description>List of VIDs that are required to be present for this paint to be available.</Description>
+                  <Required>false</Required>
+                </Element>
+                <Element>
+                  <Name>All_VID_Required</Name>
+                  <Type>Selection</Type>
+                  <Display_Name>All VIDs Required</Display_Name>
+                  <Description>If no, the only some of the VIDs are required instead of all of them.</Description>
+                  <Default>yes</Default>
+                  <Choice>yes</Choice>
+                  <Choice>no</Choice>
+                </Element>
+                <Element>
+                  <Name>Color_Components_Grid</Name>
+                  <Type>Grid</Type>
+                  <Display_Name>Color Components</Display_Name>
+                  <Description>List of color components that make up this entry.</Description>
+                  <Required>false</Required>
+                  <Element>
+                    <Name>Component_Element</Name>
+                    <Type>Element</Type>
+                    <Element>
+                      <Name>Slot</Name>
+                      <Type>Reference</Type>
+                      <Reference>
+                        <File>vehicles\sc_volt_cust.xtbl</File>
+                        <Type>Custom_vehicle_properties.Slots.Slot.Name</Type>
+                        <OpenSeparate>False</OpenSeparate>
+                      </Reference>
+                    </Element>
+                    <Element>
+                      <Name>Component</Name>
+                      <Type>Reference</Type>
+                      <Reference>
+                        <File>vehicles\sc_volt_cust.xtbl</File>
+                        <Type>Custom_vehicle_properties.Slots.Slot.Components.Component.Properties.Color_only_component.Color_slots.Color_slot.Name</Type>
+                        <OpenSeparate>False</OpenSeparate>
+                      </Reference>
+                    </Element>
+                  </Element>
+                  <Num_Display_Rows>8</Num_Display_Rows>
+                </Element>
+              </Element>
+              <Num_Display_Rows>8</Num_Display_Rows>
+            </Element>
+          </Element>
+          <Num_Display_Rows>8</Num_Display_Rows>
+        </Element>
+      </Element>
+      <Num_Display_Rows>8</Num_Display_Rows>
+    </Element>
+    <Element>
+      <Name>Externalized_Components</Name>
+      <Type>Grid</Type>
+      <Display_Name>Externalized Components</Display_Name>
+      <Element>
+        <Name>Externalized_Element</Name>
+        <Type>Element</Type>
+        <Display_Name>Externalized Element</Display_Name>
+        <Element>
+          <Name>Externalized_Component</Name>
+          <Type>Reference</Type>
+          <Reference>
+            <File>vehicles\externalized_vehicle_components.xtbl</File>
+            <Type>Custom_vehicle_properties.Component_Slots.Slot.Components.Component.Name</Type>
+            <OpenSeparate>False</OpenSeparate>
+          </Reference>
+        </Element>
+      </Element>
+      <Num_Display_Rows>8</Num_Display_Rows>
+    </Element>
+    <Element>
+      <Name>Externalized_Wheel_Groups</Name>
+      <Type>Grid</Type>
+      <Display_Name>Wheel Groups</Display_Name>
+      <Required>false</Required>
+      <Element>
+        <Name>Wheel_Group_Element</Name>
+        <Type>Element</Type>
+        <Element>
+          <Name>Group</Name>
+          <Type>Reference</Type>
+          <Reference>
+            <File>vehicle_wheel_groups.xtbl</File>
+            <Type>Wheel_Group.Name</Type>
+            <OpenSeparate>False</OpenSeparate>
+          </Reference>
+        </Element>
+      </Element>
+      <Num_Display_Rows>8</Num_Display_Rows>
+    </Element>
+  </TableDescription>
+  <EntryCategories>
+    <Category>
+      <Name>Entries</Name>
+    </Category>
+  </EntryCategories>
+</root>
