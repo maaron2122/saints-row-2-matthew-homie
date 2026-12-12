@@ -200,6 +200,8 @@ Hud_lockon = {
 }
 
 function hud_init()
+	-- Saints Volt: UI textures must be loaded into the HUD texture pool.
+	peg_load("sc_volt_hud")
 	peg_load("ui_legal_ps3_us")
 	peg_load("ui_legal_ps3")
 		
@@ -550,6 +552,7 @@ function hud_init()
 end
 
 function hud_cleanup()
+	peg_unload("sc_volt_hud")
 
 	--kill threads
 
@@ -1252,6 +1255,10 @@ function hud_player_status_inf_change(di_h, event_name)
 		radio_station = 0
 	end
 	
+	-- Saints Volt entry banner: leave other vehicle logos unchanged.
+	if vehicle_logo == "l_saints_volt.tga" or vehicle_logo == "l_saints_volt" or vehicle_logo == "L_Saints_Volt.tga" then
+		vehicle_logo = "ui_volt_entry"
+	end
 	-- Display a new vehicle logo
 	if Hud_current_veh_logo ~= vehicle_logo then
 		if vehicle_logo == "__unloaded" or vehicle_logo == 0 then

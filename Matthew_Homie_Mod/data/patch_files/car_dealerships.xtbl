@@ -1,0 +1,458 @@
+<root>
+  <Table>
+    <Dealership>
+      <Name>Foreign_Power</Name>
+      <VehicleList>
+        <Element>
+          <Vehicle>sc_volt</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>12000</Cost>
+          <Type>Misc</Type>
+          <ColorData>
+            <Colors>
+              <Color>
+                <ColorSlot>Body Color1</ColorSlot>
+                <Type>Color</Type>
+                <Name>Gang Saints</Name>
+                <Index>Gang Royal Purple</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Body Color2</ColorSlot>
+                <Type>Color</Type>
+                <Name>Gang Saints</Name>
+                <Index>Gang Royal Purple</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Body Color3</ColorSlot>
+                <Type>Color</Type>
+                <Name>Gang Saints</Name>
+                <Index>Gang Royal Purple</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Body Color4</ColorSlot>
+                <Type>Color</Type>
+                <Name>Gang Saints</Name>
+                <Index>Gang Royal Purple</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Rim Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Metal</Name>
+                <Index>Metal Black Titanium</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Trim Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Metal</Name>
+                <Index>Metal Black Titanium</Index>
+              </Color>
+            </Colors>
+          </ColorData>
+        </Element>
+        <Element>
+          <Vehicle>car_2dr_muscle04</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>20000</Cost>
+          <ColorData>
+            <Colors>
+              <Color>
+                <ColorSlot>Body Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Gloss Paint</Name>
+                <Index>Gloss Graig Red</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Rim Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Metal</Name>
+                <Index>Metal Chrome</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Window Tint</ColorSlot>
+                <Type>Color</Type>
+                <Name>Glass</Name>
+                <Index>Glass Tint 60%</Index>
+              </Color>
+            </Colors>
+          </ColorData>
+          <Type>Sports</Type>
+        </Element>
+        <Element>
+          <Vehicle>car_2dr_exoticsports04</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>20000</Cost>
+          <ColorData>
+            <Colors>
+              <Color>
+                <ColorSlot>Body Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Iridescent Paint</Name>
+                <Index>Iridescent Royal Purple</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Rim Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Metal</Name>
+                <Index>Metal Brass</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Window Tint</ColorSlot>
+                <Type>Color</Type>
+                <Name>Glass</Name>
+                <Index>Glass Tint 5%</Index>
+              </Color>
+            </Colors>
+          </ColorData>
+          <Type>Sports</Type>
+        </Element>
+        <Element>
+          <Vehicle>car_2dr_sports06</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>30000</Cost>
+          <ColorData>
+            <Colors>
+              <Color>
+                <ColorSlot>Body Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Candy Paint</Name>
+                <Index>Candy Double Yellow</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Trim Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Metal</Name>
+                <Index>Metal Aluminum</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Rim Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Metal</Name>
+                <Index>Metal Aluminum</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Window Tint</ColorSlot>
+                <Type>Color</Type>
+                <Name>Glass</Name>
+                <Index>Glass Tint 5%</Index>
+              </Color>
+            </Colors>
+          </ColorData>
+          <Type>Sports</Type>
+        </Element>
+        <Element>
+          <Vehicle>car_2dr_exoticsports01</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>40000</Cost>
+          <ColorData>
+            <Colors>
+              <Color>
+                <ColorSlot>Body Color</ColorSlot>
+                <Type>Palette</Type>
+                <Name>Candy Paint</Name>
+                <Index>Candy Lunar Eclipse Blue</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Rim Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Metal</Name>
+                <Index>Metal Chrome</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Window Tint</ColorSlot>
+                <Type>Color</Type>
+                <Name>Glass</Name>
+                <Index>Glass Tint 5%</Index>
+              </Color>
+            </Colors>
+          </ColorData>
+          <Type>Exotic</Type>
+        </Element>
+        <Element>
+          <Vehicle>car_2dr_exoticsports03</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>50000</Cost>
+          <ColorData>
+            <Colors>
+              <Color>
+                <ColorSlot>Body Color</ColorSlot>
+                <Type>Palette</Type>
+                <Name>Candy Paint</Name>
+                <Index>Candy British Racing Green</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Trim Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Metal</Name>
+                <Index>Metal Titanium</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Rim Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Metal</Name>
+                <Index>Metal Titanium</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Window Tint</ColorSlot>
+                <Type>Color</Type>
+                <Name>Glass</Name>
+                <Index>Glass Tint 40%</Index>
+              </Color>
+            </Colors>
+          </ColorData>
+          <Type>Exotic</Type>
+        </Element>
+        <Element>
+          <Vehicle>car_2dr_exoticsports05</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>60000</Cost>
+          <ColorData>
+            <Colors>
+              <Color>
+                <ColorSlot>Body Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Gloss Paint</Name>
+                <Index>Gloss Tobias Fur White</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Rim Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Metal</Name>
+                <Index>Metal Titanium</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Window Tint</ColorSlot>
+                <Type>Color</Type>
+                <Name>Glass</Name>
+                <Index>Glass Tint 80%</Index>
+              </Color>
+            </Colors>
+          </ColorData>
+          <Type>Exotic</Type>
+        </Element>
+        <Element>
+          <Vehicle>car_2dr_exoticsports06</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>60000</Cost>
+          <ColorData>
+            <Colors>
+              <Color>
+                <ColorSlot>Body Color</ColorSlot>
+                <Type>Palette</Type>
+                <Name>Pearlescent Paint</Name>
+                <Index>Pearlescent Wildlife Green</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Rim Color</ColorSlot>
+                <Type>Color</Type>
+                <Name>Metal</Name>
+                <Index>Metal Titanium</Index>
+              </Color>
+              <Color>
+                <ColorSlot>Window Tint</ColorSlot>
+                <Type>Color</Type>
+                <Name>Glass</Name>
+                <Index>Glass Tint 80%</Index>
+              </Color>
+            </Colors>
+          </ColorData>
+          <Type>Exotic</Type>
+          <StockOptions />
+        </Element>
+      </VehicleList>
+      <_Editor>
+        <Category>Entries</Category>
+      </_Editor>
+      <allow_rotation>yes</allow_rotation>
+    </Dealership>
+    <Dealership>
+      <Name>Bike_Dealer</Name>
+      <Default_View_Distance>5.0</Default_View_Distance>
+      <VehicleList>
+        <Element>
+          <Vehicle>bike_rocket01</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>15000</Cost>
+          <Type>Misc</Type>
+        </Element>
+        <Element>
+          <Vehicle>bike_rocket02</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>17500</Cost>
+          <Type>Misc</Type>
+        </Element>
+        <Element>
+          <Vehicle>bike_standard02</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>10000</Cost>
+          <Type>Misc</Type>
+        </Element>
+      </VehicleList>
+      <_Editor>
+        <Category>Entries</Category>
+      </_Editor>
+      <allow_rotation>yes</allow_rotation>
+    </Dealership>
+    <Dealership>
+      <Name>Boat_Dealer</Name>
+      <VehicleList>
+        <Element>
+          <Vehicle>boat_speed01</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>15000</Cost>
+          <Type>Misc</Type>
+        </Element>
+        <Element>
+          <Vehicle>boat_speed02</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>20000</Cost>
+          <Type>Misc</Type>
+        </Element>
+        <Element>
+          <Vehicle>boat_wavecraft01</Vehicle>
+          <Variant>Standard</Variant>
+          <Cost>7500</Cost>
+          <Type>Misc</Type>
+        </Element>
+      </VehicleList>
+      <_Editor>
+        <Category>Entries</Category>
+      </_Editor>
+      <allow_rotation>no</allow_rotation>
+    </Dealership>
+  </Table>
+  <TableTemplates>
+	</TableTemplates>
+  <TableDescription>
+    <Name>Dealership</Name>
+    <Type>TableDescription</Type>
+    <Element>
+      <Name>Name</Name>
+      <Type>Reference</Type>
+      <Reference>
+        <File>shop_names.xtbl</File>
+        <Type>Shop_Names.Name</Type>
+        <OpenSeparate>False</OpenSeparate>
+      </Reference>
+    </Element>
+    <Element>
+      <Name>Default_View_Distance</Name>
+      <Type>Float</Type>
+      <Display_Name>Default View Distance</Display_Name>
+      <Required>false</Required>
+      <Default>10.0</Default>
+    </Element>
+    <Element>
+      <Name>allow_rotation</Name>
+      <Type>Selection</Type>
+      <Display_Name>Allow Vehicle Rotation</Display_Name>
+      <Default>yes</Default>
+      <Choice>yes</Choice>
+      <Choice>no</Choice>
+    </Element>
+    <Element>
+      <Name>VehicleList</Name>
+      <Type>Grid</Type>
+      <Display_Name>Vehicle List</Display_Name>
+      <Element>
+        <Name>Element</Name>
+        <Type>Element</Type>
+        <Element>
+          <Name>Vehicle</Name>
+          <Type>Reference</Type>
+          <Reference>
+            <File>vehicles.xtbl</File>
+            <Type>Vehicle.Name</Type>
+            <OpenSeparate>False</OpenSeparate>
+          </Reference>
+        </Element>
+        <Element>
+          <Name>Variant</Name>
+          <Type>String</Type>
+        </Element>
+        <Element>
+          <Name>Cost</Name>
+          <Type>Int</Type>
+          <Default>0</Default>
+        </Element>
+        <Element>
+          <Name>Type</Name>
+          <Type>Selection</Type>
+          <Display_Name>Car Type</Display_Name>
+          <Choice>Compact</Choice>
+          <Choice>Exotic</Choice>
+          <Choice>Luxury</Choice>
+          <Choice>Sedan</Choice>
+          <Choice>SUV</Choice>
+          <Choice>Truck</Choice>
+          <Choice>Classic</Choice>
+          <Choice>Sports</Choice>
+          <Choice>Station Wagon</Choice>
+          <Choice>Muscle</Choice>
+          <Choice>Van</Choice>
+          <Choice>Minivan</Choice>
+          <Choice>Misc</Choice>
+        </Element>
+        <Element>
+          <Name>StockOptions</Name>
+          <Type>Grid</Type>
+          <Display_Name>Stock Options</Display_Name>
+          <Required>false</Required>
+          <Element>
+            <Name>Option</Name>
+            <Type>Element</Type>
+            <Element>
+              <Name>Slot</Name>
+              <Type>String</Type>
+            </Element>
+            <Element>
+              <Name>Variant</Name>
+              <Type>String</Type>
+            </Element>
+          </Element>
+          <Num_Display_Rows>8</Num_Display_Rows>
+        </Element>
+        <Element>
+          <Name>ColorData</Name>
+          <Type>Element</Type>
+          <Required>false</Required>
+          <Element>
+            <Name>Colors</Name>
+            <Type>Grid</Type>
+            <Element>
+              <Name>Color</Name>
+              <Type>Element</Type>
+              <Element>
+                <Name>ColorSlot</Name>
+                <Type>String</Type>
+              </Element>
+              <Element>
+                <Name>Type</Name>
+                <Type>Selection</Type>
+                <Choice>Color</Choice>
+                <Choice>Palette</Choice>
+              </Element>
+              <Element>
+                <Name>Name</Name>
+                <Type>String</Type>
+                <Display_Name>Palette</Display_Name>
+              </Element>
+              <Element>
+                <Name>Index</Name>
+                <Type>String</Type>
+                <Display_Name>Color</Display_Name>
+                <Default>0</Default>
+              </Element>
+            </Element>
+            <Num_Display_Rows>8</Num_Display_Rows>
+          </Element>
+        </Element>
+      </Element>
+      <Num_Display_Rows>8</Num_Display_Rows>
+    </Element>
+  </TableDescription>
+  <EntryCategories>
+    <Category>
+      <Name>Entries</Name>
+    </Category>
+  </EntryCategories>
+</root>
